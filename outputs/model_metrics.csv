@@ -1,0 +1,2 @@
+model,test_reservations,roc_auc,brier_score,baseline_brier_score,predicted_cancellation_pct,actual_cancellation_pct
+Gradient Boosting,26565,0.7044435337158105,0.19261656736822586,0.21832132946582275,29.978792003442916,31.62808206286467
